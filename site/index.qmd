@@ -1,36 +1,77 @@
 ---
-title: "IOSS: Interactive Open Source Simulator"
-subtitle: "Learn to contribute to research software. Play through real workflows in a safe sandbox, with humans first and LLMs as backup."
+pagetitle: "IOSS: Interactive Open Source Simulator"
+description: "Learn to contribute to research software. Play through real workflows in a safe sandbox, with humans first and LLMs as backup."
+page-layout: full
 toc: false
+title-block-style: none
 ---
 
+:::: {.column-screen .hero}
+::: {.landing-section}
+[IOSS · Interactive Open Source Simulator]{.hero-kicker}
+
+# Learn to contribute to research software
+
+::: {.lead}
+Play through real workflows in a safe sandbox, with humans first and LLMs as backup.
+:::
+
+::: {.hero-actions}
+[Start the sandbox](get-started.qmd){.btn .btn-primary .btn-lg}
+[[]{.bi .bi-github aria-hidden="true"} View on GitHub](https://github.com/florence-bockting/IOSS){.btn .btn-outline-primary .btn-lg}
+:::
+
+::: {.callout-note .hero-note}
+IOSS is in development and the initial outcome of a hackathon. Expect breaking changes, missing features and incomplete documentation. The website provides mainly the general idea of what we want to achieve. The product has still to be developed. Tell us what you think in the [issues](https://github.com/florence-bockting/IOSS/issues).
+:::
+:::
+::::
+
+::: {.column-screen .landing-section}
 ## Why IOSS
 
-### Does any of this sound familiar?
+### Does any of this sound familiar? {.section-intro}
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .feature-card}
+[]{.bi .bi-person-raised-hand aria-hidden="true"}
+
+#### You want to contribute
 
 - Are you a contributor looking at a new repository and wondering where on earth to begin?
-
 - Do you ever feel overwhelmed by the number of folders, files, instructions and unfamiliar tools in a project?
-
 - Have you ever wished someone could walk you through your first contribution, one step at a time?
+- Would you like a safe space to practise open-source collaboration before jumping into a real project?
+:::
+
+::: {.g-col-12 .g-col-md-6 .feature-card}
+[]{.bi .bi-people aria-hidden="true"}
+
+#### You maintain a project
 
 - Are you a maintainer who wants to make newcomers feel welcome but struggles to find the time to guide everyone?
-
 - Do you find yourself answering the same questions, reviewing contributions and trying to keep your community healthy, all at once?
+:::
+:::
 
-- Would you like a safe space to practise open-source collaboration before jumping into a real project?
-
+::: {.landing-narrow}
 If you answered yes to any of these, IOSS might be just what you're looking for.
 
 Open source is about more than code. It's about people learning from one another, sharing ideas, solving problems together and building things that others can use and improve.
 
 But finding your place in an open-source community isn't always straightforward. Sometimes, you need more than documentation. You need someone to show you around, help you understand the project, let you practise and give you the confidence to take the next step.
 
-That's why we're building IOSS.
+[That's why we're building IOSS.]{.highlight}
+:::
+:::
 
+:::: {.column-screen .band}
+::: {.landing-section .landing-narrow}
 ## How it works
 
+::: {.lead}
 IOSS is an interactive learning and exploration platform designed to help people understand, navigate and participate in open-source communities.
+:::
 
 We believe that contributing to open source should be about more than knowing how to use Git or submit a pull request. It is also about understanding the people, practices and shared responsibilities that make open-source projects work.
 
@@ -38,51 +79,109 @@ Our motivation comes from a simple observation: people are often encouraged to c
 
 Documentation is important, but sometimes you need more than a list of instructions. You need to see how a project fits together, practise what you've learned, ask questions, make mistakes and understand what to do next.
 
-That's the experience we want to create.
+[That's the experience we want to create.]{.highlight}
+:::
+::::
 
+::: {.column-screen .landing-section}
 ## What are we trying to achieve?
 
-IOSS brings together project exploration, guided learning and practical activities to help people build confidence and develop the skills to participate meaningfully in open source.
+::: {.landing-narrow .text-center}
+IOSS brings together project exploration, guided learning and practical activities to help people build confidence and develop the skills to participate meaningfully in open source. Our goals are to:
+:::
 
-Our goals are to:
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .feature-card}
+[]{.bi .bi-map aria-hidden="true"}
 
-- Make projects easier to understand. Help newcomers explore repositories, discover important files, understand project structures and learn how different parts fit together.
-- Make the first contribution less intimidating. Provide guidance through the steps involved in finding an issue, communicating with maintainers, making changes and submitting contributions.
-- Support the people who maintain projects. Help aspiring and existing maintainers develop skills in issue management, code review, constructive feedback and community support.
-- Make learning practical. Give people opportunities to practise real open-source activities rather than simply read about them.
-- Keep the human side of open source at the centre. Encourage thoughtful communication, collaboration, transparency, fairness and respect.
+#### Make projects easier to understand
+
+Help newcomers explore repositories, discover important files, understand project structures and learn how different parts fit together.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .feature-card}
+[]{.bi .bi-door-open aria-hidden="true"}
+
+#### Make the first contribution less intimidating
+
+Provide guidance through the steps involved in finding an issue, communicating with maintainers, making changes and submitting contributions.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .feature-card}
+[]{.bi .bi-tools aria-hidden="true"}
+
+#### Support the people who maintain projects
+
+Help aspiring and existing maintainers develop skills in issue management, code review, constructive feedback and community support.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .feature-card}
+[]{.bi .bi-controller aria-hidden="true"}
+
+#### Make learning practical
+
+Give people opportunities to practise real open-source activities rather than simply read about them.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .feature-card}
+[]{.bi .bi-heart aria-hidden="true"}
+
+#### Keep the human side of open source at the centre
+
+Encourage thoughtful communication, collaboration, transparency, fairness and respect.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .feature-card .feature-card-accent}
+[]{.bi .bi-stars aria-hidden="true"}
+
+#### AI as support, not replacement
 
 We are interested in how AI can support this experience, but not in replacing the people who make open source what it is. Technology should help us learn to work better together, not take away the opportunity to do so.
+:::
+:::
+:::
 
+:::: {.column-screen .band}
+::: {.column-screen .landing-section}
 ## How to use IOSS
 
+::: {.landing-narrow .text-center}
 Think of IOSS as a guide you can explore at your own pace. You don't need to know everything about open source before you begin. That's what the journey is for.
+:::
 
-1. Start with a project
+::: {.steps}
+::: {.step}
+### Start with a project
 
 Choose an open-source repository you want to understand or contribute to.
 
 Rather than being dropped into a collection of unfamiliar files, you'll be guided through the project and introduced to its structure, purpose, documentation and contribution guidelines.
 
-The aim is to help you answer a simple question: What is this project about, and how do people work on it?
+The aim is to help you answer a simple question: *What is this project about, and how do people work on it?*
+:::
 
-2. Explore the project
+::: {.step}
+### Explore the project
 
 Get to know the repository through an interactive visual tour.
 
 Discover where the source code lives, where tests are written, how documentation is organised and how the different parts of the project relate to one another.
 
 Take your time. Explore, ask questions and build an understanding of the project before deciding what you want to do next.
+:::
 
-3. Choose your learning path
+::: {.step}
+### Choose your learning path
 
 People come to open source with different interests and levels of experience. IOSS recognises that.
 
-### The Contributor Path
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .feature-card}
+[]{.bi .bi-code-slash aria-hidden="true"}
 
-For people who want to make their first contribution or become more confident contributors.
+#### The Contributor Path
 
-You can explore activities such as:
+For people who want to make their first contribution or become more confident contributors. You can explore activities such as:
 
 - Finding and understanding open issues.
 - Communicating with maintainers and other contributors.
@@ -91,12 +190,14 @@ You can explore activities such as:
 - Making changes and running tests.
 - Creating and submitting pull requests.
 - Responding to feedback and participating in code reviews.
+:::
 
-### The Maintainer Path
+::: {.g-col-12 .g-col-md-6 .feature-card}
+[]{.bi .bi-shield-check aria-hidden="true"}
 
-For people who want to understand what it takes to care for and sustain an open-source project.
+#### The Maintainer Path
 
-Activities may include:
+For people who want to understand what it takes to care for and sustain an open-source project. Activities may include:
 
 - Understanding maintainer responsibilities.
 - Triaging and managing issues.
@@ -106,8 +207,12 @@ Activities may include:
 - Handling disagreements and difficult interactions.
 - Improving project documentation and processes.
 - Building welcoming and sustainable communities.
+:::
+:::
+:::
 
-4. Learn by doing
+::: {.step}
+### Learn by doing
 
 Reading about a process is one thing. Trying it yourself is another.
 
@@ -118,54 +223,92 @@ Depending on the activity, you may practise independently with AI-supported guid
 You can work towards objectives, receive feedback, track your progress and recognise the skills you've developed.
 
 The point isn't to get everything right the first time. It's to create a space where you can learn, experiment and become more confident before taking those skills into a real community.
+:::
 
-
-5. Reflect and keep growing
+::: {.step}
+### Reflect and keep growing
 
 Open-source participation is a journey, not a checklist.
 
 As you complete activities, you'll have opportunities to reflect on what you've learned, identify areas for improvement and explore your next steps.
 
 Whether you're preparing to make your first contribution or becoming a more effective maintainer, there's always something new to learn.
+:::
+:::
+:::
+::::
 
+::: {.column-screen .landing-section}
 ## Where do we want to go?
 
-We see IOSS growing into a welcoming learning environment where understanding a project is only the beginning.
+::: {.landing-narrow .text-center}
+We see IOSS growing into a welcoming learning environment where understanding a project is only the beginning. There is much more we'd like to explore.
+:::
 
-There is much more we'd like to explore.
+::: {.grid}
+::: {.g-col-12 .g-col-md-6 .feature-card}
+[]{.bi .bi-diagram-3 aria-hidden="true"}
 
-### A richer visual exploration experience
+#### A richer visual exploration experience
 
 We want to make repository exploration more intuitive and useful, helping people understand not just where files are located, but how the different parts of a project work together.
 
 We also want to make the experience adaptable to different kinds of repositories and open-source projects.
+:::
 
-### More opportunities to learn together
+::: {.g-col-12 .g-col-md-6 .feature-card}
+[]{.bi .bi-chat-dots aria-hidden="true"}
+
+#### More opportunities to learn together
 
 We envision activities that go beyond individual exercises.
 
 Imagine practising a contribution workflow with other learners, taking on different roles in a simulated open-source project, or working together to resolve an issue. Learning can become a shared experience rather than something people have to figure out alone.
+:::
 
-### More realistic open-source scenarios
+::: {.g-col-12 .g-col-md-6 .feature-card}
+[]{.bi .bi-signpost-split aria-hidden="true"}
+
+#### More realistic open-source scenarios
 
 Open-source communities are full of situations that don't always have straightforward answers.
 
 How do you respond when a contribution needs significant changes? How do you handle a disagreement? How do you welcome someone who is completely new?
 
 We want to create opportunities to explore these situations, practise making decisions and understand the human considerations behind them.
+:::
 
-### Thoughtful AI assistance
+::: {.g-col-12 .g-col-md-6 .feature-card}
+[]{.bi .bi-lightbulb aria-hidden="true"}
+
+#### Thoughtful AI assistance
 
 AI has the potential to make learning more accessible by explaining unfamiliar concepts, providing feedback and helping people practise different interactions.
 
 We want to explore these possibilities carefully.
 
 Our priority is to encourage understanding, critical thinking and genuine participation, rather than generate contributions that people cannot explain or maintain.
+:::
 
-### A pathway from learning to belonging
+::: {.g-col-12 .feature-card .feature-card-accent}
+[]{.bi .bi-house-heart aria-hidden="true"}
+
+#### A pathway from learning to belonging
 
 Ultimately, we want IOSS to help people move beyond completing exercises.
 
 We want them to become confident enough to participate in real projects, build relationships with other contributors, take on responsibilities and eventually help sustain the communities they join.
+:::
+:::
+:::
 
-[Get started](get-started.qmd){.btn .btn-primary}
+:::: {.column-screen .band .cta-band}
+::: {.landing-section .text-center}
+## Try the sandbox
+
+::: {.hero-actions}
+[Start the sandbox](get-started.qmd){.btn .btn-primary .btn-lg}
+[[]{.bi .bi-github aria-hidden="true"} View on GitHub](https://github.com/florence-bockting/IOSS){.btn .btn-outline-primary .btn-lg}
+:::
+:::
+::::

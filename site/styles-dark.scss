@@ -1,0 +1,26 @@
+/*-- scss:defaults --*/
+
+// Keep the darkly navbar. Use a light link colour on the dark background.
+$primary: #375a7f;
+$link-color: #8ab4f8;
+
+/*-- scss:rules --*/
+
+// Lighter accent for the dark theme
+:root {
+  --landing-accent: #8ab4f8;
+  --landing-on-accent: #1b1b1b;
+  --landing-band: #2b2d30;
+  --landing-border: #484c52;
+}
+
+// The darkly primary is too dark for text on the dark background
+.hero-actions .btn-outline-primary {
+  color: var(--landing-accent);
+  border-color: var(--landing-accent);
+}
+
+.hero-actions .btn-outline-primary:hover {
+  color: var(--landing-on-accent);
+  background-color: var(--landing-accent);
+}
