@@ -1,0 +1,272 @@
+/*-- scss:defaults --*/
+
+// One accent for links, buttons and the TOC. 6.3:1 on white.
+$primary: #1a5fb4 !default;
+$headings-font-weight: 700 !default;
+
+/*-- scss:rules --*/
+
+// Accent for text, icons and step numbers. styles-dark.scss redefines it.
+:root {
+  --landing-accent: #1a5fb4;
+  --landing-on-accent: #ffffff;
+  --landing-band: #f3f6fa;
+  --landing-border: #dee2e6;
+}
+
+// Width of a section and of a text column
+.landing-section {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 3.5rem 1rem;
+}
+
+.landing-narrow {
+  max-width: 46rem;
+  margin-inline: auto;
+}
+
+.landing-section h2 {
+  text-align: center;
+  border-bottom: 0;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+// Pandoc puts a heading class on its section, so target the heading only
+.section-intro > h3 {
+  text-align: center;
+  font-weight: 400;
+  margin-bottom: 2rem;
+}
+
+// Full-width band with a tinted background
+.band {
+  background: var(--landing-band);
+}
+
+.landing-section .grid {
+  margin-bottom: 2rem;
+}
+
+// A page without a title keeps an empty header. Hide it.
+#title-block-header:not(:has(.title)) {
+  display: none;
+}
+
+// Let the hero start directly under the navbar
+#quarto-document-content:has(> .hero) {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+// Hero
+.hero {
+  text-align: center;
+  background: linear-gradient(180deg, rgba(var(--bs-primary-rgb), 0.14) 0%, transparent 100%);
+}
+
+.hero .landing-section {
+  padding-top: 4.5rem;
+  padding-bottom: 3rem;
+}
+
+.hero-kicker {
+  display: inline-block;
+  color: var(--landing-accent);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 700;
+  margin: 0.75rem auto 1rem;
+  max-width: 40rem;
+}
+
+.hero .lead {
+  max-width: 38rem;
+  margin: 0 auto 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.hero-note {
+  max-width: 40rem;
+  margin: 2.5rem auto 0;
+  text-align: left;
+}
+
+// Cards
+.feature-card {
+  padding: 1.5rem;
+  border: 1px solid var(--landing-border);
+  border-radius: 0.75rem;
+  background: var(--bs-body-bg);
+}
+
+.feature-card > p:first-child .bi {
+  font-size: 1.75rem;
+  color: var(--landing-accent);
+}
+
+.feature-card > p:first-child {
+  margin-bottom: 0.25rem;
+}
+
+.feature-card h4 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+.feature-card ul {
+  padding-left: 1.1rem;
+  margin-bottom: 0;
+}
+
+.feature-card > :last-child {
+  margin-bottom: 0;
+}
+
+.feature-card-accent {
+  border-left: 4px solid var(--landing-accent);
+}
+
+.highlight {
+  display: block;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--landing-accent);
+}
+
+// Numbered steps with a vertical line
+.steps {
+  counter-reset: step;
+  max-width: 60rem;
+  margin: 2.5rem auto 0;
+}
+
+.step {
+  position: relative;
+  padding-left: 3.75rem;
+  padding-bottom: 2rem;
+}
+
+.step::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--landing-accent);
+  color: var(--landing-on-accent);
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step::after {
+  content: "";
+  position: absolute;
+  left: calc(1.25rem - 1px);
+  top: 3rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: var(--landing-border);
+}
+
+.step:last-child::after {
+  display: none;
+}
+
+.step h3 {
+  margin-top: 0.3rem;
+  font-weight: 700;
+}
+
+.cta-band .landing-section {
+  padding-block: 3rem;
+}
+
+@media (max-width: 576px) {
+  .landing-section {
+    padding-block: 2.5rem;
+  }
+
+  .step {
+    padding-left: 3rem;
+  }
+
+  .step::before {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1.1rem;
+  }
+
+  .step::after {
+    left: calc(1rem - 1px);
+    top: 2.5rem;
+  }
+}
+
+// Title banner on content pages, same gradient as the hero
+.quarto-title-banner {
+  background: linear-gradient(180deg, rgba(var(--bs-primary-rgb), 0.14) 0%, transparent 100%);
+  color: var(--bs-body-color);
+  padding-block: 2.5rem 1.5rem;
+}
+
+.quarto-title-banner .quarto-title .title,
+.quarto-title-banner .quarto-title-block .title {
+  color: var(--bs-body-color);
+  font-weight: 700;
+}
+
+// Quarto adds 3 margins of 17px under the banner. Remove them.
+#title-block-header.quarto-title-block,
+#title-block-header .quarto-title-banner {
+  margin-bottom: 0;
+}
+
+#quarto-document-content.quarto-banner-title-block {
+  margin-top: 0;
+}
+
+.quarto-title-banner .subtitle {
+  color: var(--bs-body-color);
+  opacity: 0.85;
+}
+
+// Code blocks and tables use the card border and radius
+div.sourceCode {
+  border: 1px solid var(--landing-border);
+  border-radius: 0.5rem;
+}
+
+main table.table {
+  border: 1px solid var(--landing-border);
+  border-radius: 0.5rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+}
+
+main table.table > :last-child > tr:last-child > * {
+  border-bottom: 0;
+}
+
