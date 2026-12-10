@@ -5,8 +5,8 @@ project:
 website:
   title: "IOSS"
   description: "Learn to contribute to research software in a safe sandbox."
-  site-url: https://florence-bockting.github.io/IOSS/
-  repo-url: https://github.com/florence-bockting/IOSS
+  site-url: https://olebialas.github.io/IOSS/
+  repo-url: https://github.com/OleBialas/IOSS
   navbar:
     left:
       - href: index.qmd
@@ -15,7 +15,7 @@ website:
       - developers.qmd
     right:
       - icon: github
-        href: https://github.com/florence-bockting/IOSS
+        href: https://github.com/OleBialas/IOSS
         aria-label: IOSS on GitHub
   page-footer:
     center: "IOSS: Interactive Open Source Simulator"

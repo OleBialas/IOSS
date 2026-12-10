@@ -18,11 +18,11 @@ Play through real workflows in a safe sandbox, with humans first and LLMs as bac
 
 ::: {.hero-actions}
 [Start the sandbox](get-started.qmd){.btn .btn-primary .btn-lg}
-[[]{.bi .bi-github aria-hidden="true"} View on GitHub](https://github.com/florence-bockting/IOSS){.btn .btn-outline-primary .btn-lg}
+[[]{.bi .bi-github aria-hidden="true"} View on GitHub](https://github.com/OleBialas/IOSS){.btn .btn-outline-primary .btn-lg}
 :::
 
 ::: {.callout-note .hero-note}
-IOSS is in development and the initial outcome of a hackathon. Expect breaking changes, missing features and incomplete documentation. The website provides mainly the general idea of what we want to achieve. The product has still to be developed. Tell us what you think in the [issues](https://github.com/florence-bockting/IOSS/issues).
+IOSS is in development and the initial outcome of a hackathon. Expect breaking changes, missing features and incomplete documentation. The website provides mainly the general idea of what we want to achieve. The product has still to be developed. Tell us what you think in the [issues](https://github.com/OleBialas/IOSS/issues).
 :::
 :::
 ::::
@@ -308,7 +308,7 @@ We want them to become confident enough to participate in real projects, build r
 
 ::: {.hero-actions}
 [Start the sandbox](get-started.qmd){.btn .btn-primary .btn-lg}
-[[]{.bi .bi-github aria-hidden="true"} View on GitHub](https://github.com/florence-bockting/IOSS){.btn .btn-outline-primary .btn-lg}
+[[]{.bi .bi-github aria-hidden="true"} View on GitHub](https://github.com/OleBialas/IOSS){.btn .btn-outline-primary .btn-lg}
 :::
 :::
 ::::

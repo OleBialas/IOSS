@@ -74,7 +74,7 @@ The first two commands print a version number. The last command prints `Hello fr
 Clone IOSS:
 
 ```bash
-git clone https://github.com/florence-bockting/IOSS.git
+git clone https://github.com/OleBialas/IOSS.git
 ```
 
 Go to the sandbox folder:
@@ -112,7 +112,7 @@ grep NEWCOMER_PASSWORD .env
 - **The quest issue** is pinned in the issue list. It shows your tasks as a checklist. When you finish a task, the bot ticks the box and names the next task.
 - **The actors** answer you. For example, the maintainer assigns an issue to you when you write that you want to work on it.
 
-The steps of the game are in the [scenario file](https://github.com/florence-bockting/IOSS/blob/main/scenarios/first-contribution.md).
+The steps of the game are in the [scenario file](https://github.com/OleBialas/IOSS/blob/main/scenarios/first-contribution.md).
 
 ## Start again
 
@@ -132,4 +132,4 @@ Then start the sandbox again.
 
 ## More information
 
-The [sandbox README](https://github.com/florence-bockting/IOSS/blob/main/sandbox/README.md) explains the CI, the tour and the quest in detail.
+The [sandbox README](https://github.com/OleBialas/IOSS/blob/main/sandbox/README.md) explains the CI, the tour and the quest in detail.

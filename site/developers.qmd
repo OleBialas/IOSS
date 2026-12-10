@@ -9,7 +9,7 @@ This page is for you if you want to improve IOSS itself: the sandbox, the game, 
 
 You do not have to write code to help.
 
-- **Report a problem or an idea.** Open an [issue](https://github.com/florence-bockting/IOSS/issues). Write what you did, what you expected and what happened.
+- **Report a problem or an idea.** Open an [issue](https://github.com/OleBialas/IOSS/issues). Write what you did, what you expected and what happened.
 - **Improve a text.** Tour steps, quest tasks, scenario steps and this website are all plain text files.
 - **Add a task or a scenario.** Most tasks need only a change in one configuration file.
 - **Improve the sandbox.** The setup script and the game master are small Python programs. They use only the standard library.
@@ -21,7 +21,7 @@ For a large change, open an issue first. Then we can agree on the design before 
 The practice repository [tinystats](https://github.com/florence-bockting/tinystats) is a Git submodule in `projects/tinystats`. Clone IOSS with its submodule:
 
 ```bash
-git clone --recurse-submodules https://github.com/florence-bockting/IOSS.git
+git clone --recurse-submodules https://github.com/OleBialas/IOSS.git
 ```
 
 If you already cloned IOSS without the submodule, run this command in the clone:
@@ -35,7 +35,7 @@ git submodule update --init
 Fork the repository on GitHub first. Clone your fork. Then add the original repository as `upstream`, so you can get the latest changes:
 
 ```bash
-git remote add upstream https://github.com/florence-bockting/IOSS.git
+git remote add upstream https://github.com/OleBialas/IOSS.git
 ```
 :::
 
@@ -75,7 +75,7 @@ git remote add upstream https://github.com/florence-bockting/IOSS.git
 The seed patches match the commit of tinystats that the submodule points to. If you update the submodule, apply the patches again to make sure that they still work.
 :::
 
-The [sandbox README](https://github.com/florence-bockting/IOSS/blob/main/sandbox/README.md) and the [seed README](https://github.com/florence-bockting/IOSS/blob/main/seed/README.md) explain each part in detail.
+The [sandbox README](https://github.com/OleBialas/IOSS/blob/main/sandbox/README.md) and the [seed README](https://github.com/OleBialas/IOSS/blob/main/seed/README.md) explain each part in detail.
 
 ## Make a change
 
@@ -177,8 +177,8 @@ A maintainer merges the pull request after the review. A change to `site/` goes 
 
 ## License
 
-IOSS uses the [CC0 1.0 Universal](https://github.com/florence-bockting/IOSS/blob/main/LICENSE) license. When you contribute, you release your contribution under the same license.
+IOSS uses the [CC0 1.0 Universal](https://github.com/OleBialas/IOSS/blob/main/LICENSE) license. When you contribute, you release your contribution under the same license.
 
 ## Get help
 
-Open an [issue](https://github.com/florence-bockting/IOSS/issues) with your question. A question is a contribution too: it shows us where the documentation is not clear.
+Open an [issue](https://github.com/OleBialas/IOSS/issues) with your question. A question is a contribution too: it shows us where the documentation is not clear.
