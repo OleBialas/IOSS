@@ -15,7 +15,19 @@ Each path has the same fields:
 - **Start:** the prerequisites.
 - **Stages:** the tasks, in order. A stage needs the stage before it.
 - **Checkpoint:** the exercise in the sandbox that shows the goal.
-- **Sandbox needs:** the features that the game must have for this path.
+- **Sandbox needs:** the features that the game must have for this path. See [sandbox-requirements.md](sandbox-requirements.md).
+
+## Outside the sandbox
+
+The sandbox has no chat, mailing list, forum or private report channel. The paths do not use these tasks: C46, C50, C53, C75, C87, M27, M49. The task tables keep them.
+
+The sandbox has no security lead role. The paths do not use the security tasks M91–M97. Task M90 stays in the New project path.
+
+For community building, read these references in [references.md](references.md):
+
+- 7: Fogel, *Producing open source software*, [Chapter 6 "Communications"](https://producingoss.com/en/communications.html). It covers forums, written culture and difficult people.
+- 36: Open Source Guides, *Building welcoming communities*.
+- 37: CHAOSS, *Practitioner guides* for community health.
 
 ## The ladder
 
@@ -74,12 +86,12 @@ flowchart LR
 
 - **Goal:** You choose a project that fits you and know how to reach its people.
 - **Start:** No prerequisites.
-- **Checkpoint:** Name the project and the reason for your choice. Post 1 good first question in its chat.
-- **Sandbox needs:** 2–3 seeded projects with different activity and rules, a chat channel, a mentor actor.
+- **Checkpoint:** Name the project and the reason for your choice. Post 1 good first question in an issue.
+- **Sandbox needs:** 2–3 seeded projects with different activity and rules, a mentor actor.
 
 ```mermaid
 flowchart LR
-  A["Choose<br/>C82, C49, C10"] --> B["Observe<br/>C53, C54, C52"] --> C["Connect<br/>C50, C51"] --> K{{Checkpoint}}
+  A["Choose<br/>C82, C49, C10"] --> B["Observe<br/>C54, C52"] --> C["Connect<br/>C51"] --> K{{Checkpoint}}
 ```
 
 #### New to GitHub
@@ -172,12 +184,12 @@ flowchart LR
 
 - **Goal:** You help other contributors and take part in the community.
 - **Start:** First contribution.
-- **Checkpoint:** Introduce yourself in the newcomer channel. Review the pull request of another contributor actor.
-- **Sandbox needs:** a newcomer channel, a pull request of a contributor actor.
+- **Checkpoint:** Introduce yourself in the welcome issue. Review the pull request of another contributor actor.
+- **Sandbox needs:** a welcome issue, a pull request of a contributor actor.
 
 ```mermaid
 flowchart LR
-  A["Join<br/>C46, C44"] --> B["Peer review<br/>C42, C43, C77"] --> C["Recognition<br/>C79, C83"] --> K{{Checkpoint}}
+  A["Join<br/>C44"] --> B["Peer review<br/>C42, C43, C77"] --> C["Recognition<br/>C79, C83"] --> K{{Checkpoint}}
 ```
 
 #### Code contributor
@@ -185,11 +197,11 @@ flowchart LR
 - **Goal:** You make a change to the code that the maintainers accept with few review rounds.
 - **Start:** First contribution.
 - **Checkpoint:** Change the behaviour of a function. Add a test and a release note. Build the docs.
-- **Sandbox needs:** a code change that needs a test, a docs build, a release-note folder, a mailing list or forum actor.
+- **Sandbox needs:** a code change that needs a test, a docs build, a release-note folder.
 
 ```mermaid
 flowchart LR
-  A["Understand<br/>C60, C61"] --> B["Docs<br/>C59, C74"] --> C["Larger change<br/>C75, C73"] --> K{{Checkpoint}}
+  A["Understand<br/>C60, C61"] --> B["Docs<br/>C59, C74"] --> C["Larger change<br/>C73"] --> K{{Checkpoint}}
 ```
 
 #### Mentored programme
@@ -209,11 +221,11 @@ flowchart LR
 - **Goal:** You become a productive member of a research software team in 90 days.
 - **Start:** Team member.
 - **Checkpoint:** Own 1 deliverable. Give 1 short talk to the team.
-- **Sandbox needs:** a team chat, a meeting-notes page, a buddy actor, a supervisor actor.
+- **Sandbox needs:** a meeting-notes page, a buddy actor, a supervisor actor.
 
 ```mermaid
 flowchart LR
-  A["Days 1–30<br/>C84, C85, C86, C87, C88, C89"] --> B["Days 31–60<br/>C90, C93, C95"] --> C["Days 61–90<br/>C91, C92, C94"] --> D["Practice<br/>C96, C97"] --> K{{Checkpoint}}
+  A["Days 1–30<br/>C84, C85, C86, C88, C89"] --> B["Days 31–60<br/>C90, C93, C95"] --> C["Days 61–90<br/>C91, C92, C94"] --> D["Practice<br/>C96, C97"] --> K{{Checkpoint}}
 ```
 
 ## Part B · Maintainers
@@ -240,7 +252,6 @@ flowchart LR
     T["Triager<br/>triage"]
     V["Reviewer<br/>write"]
     M["Release manager<br/>maintain"]
-    X["Security lead<br/>admin"]
     CL["Community lead<br/>write"]
     G["Governance lead<br/>admin"]
     CT["Conduct team<br/>admin"]
@@ -253,7 +264,6 @@ flowchart LR
   C --> V
   C --> CL
   V --> M
-  V --> X
   CL --> G
   CL --> CT
   H -.- C
@@ -266,12 +276,12 @@ flowchart LR
 
 - **Goal:** You move from contributor to maintainer with support from the team.
 - **Start:** You contributed to the project several times. In the game: the first contribution and 1 branch of part A.
-- **Checkpoint:** Post an introduction and your goals in the maintainer channel. Agree on a check-in date with your mentor.
-- **Sandbox needs:** a maintainer channel, a mentor actor.
+- **Checkpoint:** Post an introduction and your goals in an issue for the maintainers. Agree on a check-in date with your mentor.
+- **Sandbox needs:** an issue for the maintainers, a mentor actor.
 
 ```mermaid
 flowchart LR
-  A["Orient<br/>M120, M27, M28"] --> B["Connect<br/>M29, M30, M31, M33"] --> C["Grow<br/>M118, M119"] --> K{{Checkpoint}}
+  A["Orient<br/>M120, M28"] --> B["Connect<br/>M29, M30, M31, M33"] --> C["Grow<br/>M118, M119"] --> K{{Checkpoint}}
 ```
 
 #### Inherited project
@@ -324,7 +334,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  A["Routine<br/>M52, M25"] --> B["Sort<br/>M1, M44, M41"] --> C["Check<br/>M38, M39, M40"] --> D["Act<br/>M42, M47, M2, M43, M14, M48, M49, M144"] --> E["Clean up<br/>M51, M50, M20, M145"] --> K{{Checkpoint}}
+  A["Routine<br/>M52, M25"] --> B["Sort<br/>M1, M44, M41"] --> C["Check<br/>M38, M39, M40"] --> D["Act<br/>M42, M47, M2, M43, M14, M48, M144"] --> E["Clean up<br/>M51, M50, M20, M145"] --> K{{Checkpoint}}
 ```
 
 #### Reviewer
@@ -349,18 +359,6 @@ flowchart LR
 ```mermaid
 flowchart LR
   A["Plan<br/>M46, M53, M83"] --> B["Prepare<br/>M84, M87, M88, M134, M135"] --> C["Publish<br/>M85, M86, M163, M164"] --> K{{Checkpoint}}
-```
-
-#### Security lead
-
-- **Goal:** You handle a vulnerability report without harm to the users.
-- **Start:** Reviewer. Admin permission.
-- **Checkpoint:** Handle 1 seeded vulnerability report from the receipt to the published advisory.
-- **Sandbox needs:** a private report channel, a reporter actor, a security advisory or a substitute for it.
-
-```mermaid
-flowchart LR
-  A["Prepare<br/>M90"] --> B["Receive<br/>M91, M92"] --> C["Coordinate<br/>M93, M94"] --> D["Fix and publish<br/>M95, M96, M97"] --> K{{Checkpoint}}
 ```
 
 #### Community lead
@@ -392,7 +390,7 @@ flowchart LR
 - **Goal:** You handle a conduct report fairly, fast and in confidence.
 - **Start:** Community lead. Admin permission, so that you can block a user.
 - **Checkpoint:** Handle 1 seeded conduct report from the receipt to the outcome. Handle 1 appeal.
-- **Sandbox needs:** a private report channel, a reporter actor, a reported actor, a committee member with a conflict of interest.
+- **Sandbox needs:** a reporter actor, a reported actor, a committee member with a conflict of interest.
 
 ```mermaid
 flowchart LR
