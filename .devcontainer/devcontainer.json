@@ -1,0 +1,24 @@
+{
+  "name": "IOSS sandbox",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    // Docker in Docker, not Docker outside of Docker: the bind mounts in
+    // sandbox/compose.yaml need the daemon to see the workspace files.
+    // moby packages do not exist for Debian trixie, the base of the image.
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
+  },
+  "remoteEnv": {
+    // The forwarded URL of port 3000. Forgejo must know its public URL.
+    "FORGEJO_ROOT_URL": "https://${containerEnv:CODESPACE_NAME}-3000.${containerEnv:GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}/"
+  },
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Forgejo",
+      "onAutoForward": "notify"
+    }
+  },
+  "postStartCommand": "bash .devcontainer/start.sh"
+}
