@@ -4,7 +4,10 @@
   "features": {
     // Docker in Docker, not Docker outside of Docker: the bind mounts in
     // sandbox/compose.yaml need the daemon to see the workspace files.
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    // moby packages do not exist for Debian trixie, the base of the image.
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
   },
   "remoteEnv": {
     // The forwarded URL of port 3000. Forgejo must know its public URL.
