@@ -18,6 +18,10 @@ done
 docker compose up -d
 python3 setup.py
 
+# The browser shows the forwarded URL as the clone URL. That URL is private,
+# so git cannot use it. Git sends requests for it to localhost instead.
+git config --global url."http://localhost:3000/".insteadOf "${browser_url}"
+
 # Show the login of the learner in the learner folder. Git ignores the file.
 password=$(sed -n 's/^NEWCOMER_PASSWORD=//p' .env)
 cat > ../learner/LOGIN.md <<EOF
