@@ -3,8 +3,9 @@
 # setup.py skips the seed steps when sandbox/.env exists.
 set -euo pipefail
 
-: "${FORGEJO_ROOT_URL:=https://${CODESPACE_NAME}-3000.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}/}"
-export FORGEJO_ROOT_URL
+# The browser reaches Forgejo through the forwarded URL of port 3000.
+# Forgejo itself keeps ROOT_URL http://localhost:3000/. See devcontainer.json.
+browser_url="https://${CODESPACE_NAME}-3000.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}/"
 
 cd "$(dirname "$0")/../sandbox"
 
@@ -17,6 +18,21 @@ done
 docker compose up -d
 python3 setup.py
 
+# Show the login of the learner in the learner folder. Git ignores the file.
+password=$(sed -n 's/^NEWCOMER_PASSWORD=//p' .env)
+cat > ../learner/LOGIN.md <<EOF
+# Sandbox login
+
+- Forgejo in the browser: ${browser_url}tinystats/tinystats
+- User: newcomer
+- Password: ${password}
+
+Clone the repository in the terminal. The clone URL that Forgejo shows works too:
+
+\`\`\`bash
+git clone http://localhost:3000/tinystats/tinystats.git
+\`\`\`
+EOF
+
 echo
-echo "Forgejo: ${FORGEJO_ROOT_URL}tinystats/tinystats"
-echo "Passwords: sandbox/.env"
+cat ../learner/LOGIN.md

@@ -9,10 +9,9 @@
       "moby": false
     }
   },
-  "remoteEnv": {
-    // The forwarded URL of port 3000. Forgejo must know its public URL.
-    "FORGEJO_ROOT_URL": "https://${containerEnv:CODESPACE_NAME}-3000.${containerEnv:GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}/"
-  },
+  // Forgejo keeps its default ROOT_URL http://localhost:3000/. Then the clone
+  // URL that Forgejo shows works in the codespace terminal, and CI jobs reach
+  // Forgejo. The forwarded URL of the port stays private.
   "forwardPorts": [3000],
   "portsAttributes": {
     "3000": {
