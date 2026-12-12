@@ -9,9 +9,10 @@
       "moby": false
     }
   },
-  // Forgejo keeps its default ROOT_URL http://localhost:3000/. Then the clone
-  // URL that Forgejo shows works in the codespace terminal, and CI jobs reach
-  // Forgejo. The forwarded URL of the port stays private.
+  // ROOT_URL of Forgejo is the forwarded URL of the port, so the links in
+  // Forgejo open in the browser. The port stays private, so git cannot use
+  // that URL. start.sh and setup.py tell git to use localhost:3000 instead,
+  // in the codespace terminal and in CI jobs.
   "forwardPorts": [3000],
   "portsAttributes": {
     "3000": {

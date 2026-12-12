@@ -4,8 +4,10 @@
 set -euo pipefail
 
 # The browser reaches Forgejo through the forwarded URL of port 3000.
-# Forgejo itself keeps ROOT_URL http://localhost:3000/. See devcontainer.json.
+# Forgejo builds its links from ROOT_URL, so ROOT_URL is this URL.
+# compose.yaml reads FORGEJO_ROOT_URL. setup.py gives it to the runner.
 browser_url="https://${CODESPACE_NAME}-3000.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}/"
+export FORGEJO_ROOT_URL="${browser_url}"
 
 cd "$(dirname "$0")/../sandbox"
 
@@ -37,6 +39,11 @@ Clone the repository in the terminal. The clone URL that Forgejo shows works too
 git clone http://localhost:3000/tinystats/tinystats.git
 \`\`\`
 EOF
+
+# The learner works in the tinystats clone, outside the learner folder.
+# Each new terminal shows the login. Add the line only once.
+login_file="$(cd ../learner && pwd)/LOGIN.md"
+grep -qF "${login_file}" ~/.bashrc || echo "cat '${login_file}'" >> ~/.bashrc
 
 echo
 cat ../learner/LOGIN.md
