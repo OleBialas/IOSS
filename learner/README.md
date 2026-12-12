@@ -6,11 +6,12 @@ that you do here can break a real project.
 
 ## 1. Get your login
 
-The file `LOGIN.md` in this folder contains:
+The file `LOGIN.md` in this folder contains the Forgejo link for the browser
+and two logins. Each login plays a different role:
 
-- the Forgejo link for the browser
-- your user name and password
-- the clone command
+- **contributor** has write access. You clone the repository directly.
+- **newcomer** has read access only. You fork the repository first, as on
+  GitHub when you are not a member of the project.
 
 Each new terminal also shows this login. To open a terminal, select
 **Terminal → New Terminal**.
@@ -23,15 +24,21 @@ Each new terminal also shows this login. To open a terminal, select
 
 The quest tells you what to do next.
 
-## 3. Clone tinystats
+## 3. Clone or fork tinystats
 
-In the terminal, run:
+As **contributor**:
 
-```bash
-git clone http://localhost:3000/tinystats/tinystats.git
-```
+1. In Forgejo, open `tinystats/tinystats`.
+2. Select **HTTPS**. Copy the clone URL.
+3. In the terminal, run `git clone <URL>`.
 
-You can also copy the clone URL that Forgejo shows. Both URLs work.
+As **newcomer**:
+
+1. In Forgejo, open `tinystats/tinystats`. Select **Fork**.
+2. In your fork `newcomer/tinystats`, copy the **HTTPS** clone URL.
+3. In the terminal, run `git clone <URL of your fork>`.
+4. Copy the clone URL of `tinystats/tinystats`. Add it as `upstream`:
+   `git remote add upstream <URL>`.
 
 ## 4. Open tinystats in VS Code
 
@@ -57,4 +64,5 @@ so that git asks in the terminal:
 GIT_ASKPASS= git push -u origin <branch>
 ```
 
-Type your user name and password from `LOGIN.md`.
+Type your user name and password from `LOGIN.md`. As **newcomer**, push to
+your fork (`origin`), not to `upstream`.

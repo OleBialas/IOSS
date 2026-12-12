@@ -24,20 +24,19 @@ python3 setup.py
 # so git cannot use it. Git sends requests for it to localhost instead.
 git config --global url."http://localhost:3000/".insteadOf "${browser_url}"
 
-# Show the login of the learner in the learner folder. Git ignores the file.
-password=$(sed -n 's/^NEWCOMER_PASSWORD=//p' .env)
+# Show the logins of the learner in the learner folder. Git ignores the file.
+# The file shows no clone URL: the learner copies it from Forgejo.
+contributor_password=$(sed -n 's/^CONTRIBUTOR_PASSWORD=//p' .env)
+newcomer_password=$(sed -n 's/^NEWCOMER_PASSWORD=//p' .env)
 cat > ../learner/LOGIN.md <<EOF
 # Sandbox login
 
-- Forgejo in the browser: ${browser_url}tinystats/tinystats
-- User: newcomer
-- Password: ${password}
+Forgejo in the browser: ${browser_url}tinystats/tinystats
 
-Clone the repository in the terminal. The clone URL that Forgejo shows works too:
-
-\`\`\`bash
-git clone http://localhost:3000/tinystats/tinystats.git
-\`\`\`
+| Role | User | Password | Access |
+| :-- | :-- | :-- | :-- |
+| Contributor | contributor | ${contributor_password} | Write. Clone the repository. |
+| Newcomer | newcomer | ${newcomer_password} | Read only. Fork the repository first. |
 EOF
 
 # The learner works in the tinystats clone, outside the learner folder.

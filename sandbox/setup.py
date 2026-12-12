@@ -39,7 +39,10 @@ ADMIN = "ioss-admin"
 ACTORS = {
     "maintainer": "admin",
     "reviewer": "write",
-    "newcomer": "write",
+    # The contributor has write access and clones the repository.
+    "contributor": "write",
+    # The newcomer has read access only and must fork the repository.
+    "newcomer": None,
     "fellow": None,
     "ci-bot": "write",
     # The voice of the game. It opens and edits the quest issue.
