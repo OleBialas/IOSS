@@ -16,4 +16,4 @@ cloud/terraform/build/
 
 # Working folder of the learner in a codespace
 learner/*
-!learner/.gitkeep
+!learner/README.md

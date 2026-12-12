@@ -26,6 +26,11 @@
   // Lifecycle commands run in workspaceFolder.
   "postStartCommand": "bash ../.devcontainer/start.sh",
   "customizations": {
+    // Open the guide of the learner the first time the codespace opens.
+    // Works only in the VS Code web client. Paths start at the repository root.
+    "codespaces": {
+      "openFiles": ["learner/README.md"]
+    },
     "vscode": {
       "settings": {
         // Show only the tinystats clone in Source Control, not IOSS.
