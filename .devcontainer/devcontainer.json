@@ -20,5 +20,17 @@
       "onAutoForward": "notify"
     }
   },
-  "postStartCommand": "bash .devcontainer/start.sh"
+  // The learner starts in an empty folder and clones tinystats there.
+  // The folder must exist in the repository: Codespaces opens it at once.
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/learner",
+  // Lifecycle commands run in workspaceFolder.
+  "postStartCommand": "bash ../.devcontainer/start.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        // Show only the tinystats clone in Source Control, not IOSS.
+        "git.openRepositoryInParentFolders": "never"
+      }
+    }
+  }
 }
