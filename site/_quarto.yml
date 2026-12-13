@@ -12,6 +12,7 @@ website:
       - href: index.qmd
         text: Home
       - get-started.qmd
+      - codespaces.qmd
       - developers.qmd
     right:
       - icon: github

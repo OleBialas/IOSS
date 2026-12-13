@@ -1,0 +1,117 @@
+---
+title: "Play in the browser"
+subtitle: "Start the sandbox in GitHub Codespaces. You do not install Docker."
+---
+
+::: {.callout-warning}
+## In development
+The Codespaces setup is a prototype. Do not use it in production, for example
+in a course or a workshop. This page documents the setup for the IOSS team.
+:::
+
+GitHub Codespaces runs the sandbox on a virtual machine at GitHub. You work in
+VS Code in the browser. Forgejo opens in a second browser tab. Nothing that you
+do in the sandbox reaches GitHub.
+
+To run the sandbox on your own computer instead, read
+[Get started](get-started.qmd).
+
+## Requirements
+
+- A GitHub account
+- A free quota of Codespaces hours. A GitHub Free account gets 120 core hours
+  per month. On a 2-core machine, this is 60 hours.
+
+::: {.callout-note}
+A running codespace uses your quota. Stop the codespace when you take a break.
+:::
+
+## Start the sandbox
+
+1. Open the [IOSS repository](https://github.com/OleBialas/IOSS) on GitHub.
+2. Select **Code → Codespaces → Create codespace on main**.
+3. Wait until the codespace is ready. It installs Docker and starts Forgejo.
+   This takes less than 5 minutes.
+
+The codespace opens the folder `learner`. The file `README.md` in this folder
+has the same steps as this page.
+
+## Log in
+
+The file `LOGIN.md` in the folder `learner` has the Forgejo link and 2 logins.
+Each new terminal also shows them. To open a terminal, select
+**Terminal → New Terminal**.
+
+| Login | Access | What you do |
+| :-- | :-- | :-- |
+| `contributor` | Write | Clone the repository directly. |
+| `newcomer` | Read only | Fork the repository first, as on GitHub when you are not a member of the project. |
+
+1. Open the Forgejo link from `LOGIN.md` in the browser. Only you can open
+   this link.
+2. Log in with 1 of the 2 logins.
+3. In `tinystats/tinystats`, open the issue **Quest: your first contribution**.
+
+The quest tells you what to do next.
+
+::: {.callout-important}
+The quest follows only `newcomer`. As `contributor`, you can practise, but the
+bot ticks no tasks.
+:::
+
+## Clone or fork tinystats
+
+As `contributor`:
+
+1. In Forgejo, open `tinystats/tinystats`.
+2. Select **HTTPS**. Copy the clone URL.
+3. In the terminal, run `git clone <URL>`.
+
+As `newcomer`:
+
+1. In Forgejo, open `tinystats/tinystats`. Select **Fork**.
+2. In your fork `newcomer/tinystats`, copy the **HTTPS** clone URL.
+3. In the terminal, run `git clone <URL of your fork>`.
+4. Copy the clone URL of `tinystats/tinystats`. Add it as `upstream`:
+
+```bash
+git remote add upstream <URL>
+```
+
+Then open the clone in VS Code:
+
+```bash
+cd tinystats
+code -r .
+```
+
+VS Code reloads with `tinystats` as the workspace. The status bar at the bottom
+left shows your current branch.
+
+## Push your branch
+
+```bash
+git push -u origin <branch>
+```
+
+When git asks for a user name and a password, use your login from `LOGIN.md`.
+As `newcomer`, push to your fork (`origin`), not to `upstream`.
+
+## Stop and continue later
+
+- To stop the codespace, open
+  [github.com/codespaces](https://github.com/codespaces). Select **⋯ → Stop
+  codespace**.
+- To continue, open the codespace from the same page. Your clone is still
+  there.
+- After a restart, the codespace opens the folder `learner` again. Run
+  `code -r tinystats` to open your clone.
+
+## Start again
+
+::: {.callout-warning}
+This deletes all your work in the sandbox.
+:::
+
+Delete the codespace on [github.com/codespaces](https://github.com/codespaces).
+Then create a new codespace.

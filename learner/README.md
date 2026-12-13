@@ -24,6 +24,9 @@ Each new terminal also shows this login. To open a terminal, select
 
 The quest tells you what to do next.
 
+The quest follows only **newcomer**. As **contributor**, you can practise, but
+the bot ticks no tasks.
+
 ## 3. Clone or fork tinystats
 
 As **contributor**:
@@ -57,12 +60,12 @@ If the codespace restarts, it opens this folder again. Then run
 
 ## 5. Push your branch
 
-When git asks for a password, VS Code cannot show the prompt. Push like this,
-so that git asks in the terminal:
-
 ```bash
-GIT_ASKPASS= git push -u origin <branch>
+git push -u origin <branch>
 ```
 
-Type your user name and password from `LOGIN.md`. As **newcomer**, push to
-your fork (`origin`), not to `upstream`.
+When git asks for a user name and a password, use your login from `LOGIN.md`.
+As **newcomer**, push to your fork (`origin`), not to `upstream`.
+
+The website has the same guide, with steps to stop and restart the codespace:
+[Play in the browser](https://olebialas.github.io/IOSS/codespaces.html).
