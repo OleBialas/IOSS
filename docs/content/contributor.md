@@ -13,7 +13,7 @@
 | 11 | Orientation | Read the README, `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`. | `CONTRIBUTING.md` says which contributions the project wants. | 5, 20, 23, 30, 35 |
 | 12 | Orientation | Check that the project is active. | Recent commits, response times, the Insights tab. | 5, 6 |
 | 13 | Orientation | Find a beginner-friendly issue. | Labels "good first issue" and "help wanted". Add `/contribute` to the repository URL. | 5, 20, 23, 24, 27, 30, 35 |
-| 14 | Orientation | Start with a small change in a project that you use. | Docs, typo fixes, translations and triage are contributions too. | 5, 23, 27, 35 |
+| 14 | Orientation | Start with a small change in a project that you use. | Docs, typo fixes, translations, and triage are contributions too. | 5, 23, 27, 35 |
 | 15 | Issues | Search the issues before you open a new one. | If an issue exists, comment there. | 5, 20 |
 | 16 | Issues | Report a bug with context. | What you did, how to reproduce it, what you expected. | 5 |
 | 17 | Issues | Explain why a new feature helps the project. | | 5 |
@@ -29,7 +29,7 @@
 | 27 | Git workflow | Agree with your collaborators who works on which part. | This prevents more conflicts than any Git command. | 21 |
 | 28 | Git workflow | Run the pre-commit hooks before you commit. | <https://pre-commit.com> | 22 |
 | 29 | Pull request | Open a pull request from your branch. Check the target branch. | From a fork, the target is the default branch of the upstream repository. | 22, 23, 26 |
-| 30 | Pull request | Write a clear title and description. | Reviewers check the target branch, the title, the description, the commits and the changes. | 22, 30 |
+| 30 | Pull request | Write a clear title and description. | Reviewers check the target branch, the title, the description, the commits, and the changes. | 22, 30 |
 | 31 | Pull request | Write `Closes #<number>` in the pull request. | `Fixes` and `Resolves` also work. | 5, 22 |
 | 32 | Pull request | Open a draft pull request for unfinished work. | Nobody can merge a draft. You get feedback early. | 5, 22, 30 |
 | 33 | Pull request | Run the tests. Follow the style of the project. | Add tests for new code. | 5, 24, 30, 35 |
@@ -52,7 +52,7 @@
 | 50 | Orientation | Find the chat or the forum of the project. Ask there when you are stuck. | Outreachy: ask after about 2 hours without progress. | 23, 27, 34 |
 | 51 | Orientation | Find a mentor. | "Difficulty to find a mentor" is a known barrier. Outreachy: ask the mentor for a first task. | 27, 29, 34, 35 |
 | 52 | Orientation | Read the AI policy of the project before you contribute. | Some projects accept no AI-generated content, for example Creative Commons. | 28, 29, 30 |
-| 53 | Orientation | Observe the communication of the project before you post. | Read the mailing list, the chat and recent pull requests. | 28, 35 |
+| 53 | Orientation | Observe the communication of the project before you post. | Read the mailing list, the chat, and recent pull requests. | 28, 35 |
 | 54 | Orientation | Research the project before you ask a question. | A bad question: "Can you tell me more about this project?" | 29 |
 | 55 | Orientation | Find out how the project wants you to claim an issue. | Many projects want a comment (task C1). Creative Commons: do not ask; submit a pull request. Choose another issue if someone was active on it in the last 7 days. | 5, 30 |
 | 56 | Orientation | Learn the labels for newcomers. | "good first issue", "help wanted", "first patch". NumPy uses "Sprintable". | 24, 27, 30 |
@@ -84,13 +84,13 @@
 | 82 | Community | Choose a project that fits your skills. | List your skills. Research 3–5 projects. Then choose 1–2. | 23, 28 |
 | 83 | Community | Contribute at a steady pace. | Several contributions are better than one. | 27 |
 | 84 | Team onboarding | Get access to the repositories and the compute resources. | Days 1–30. | 31, 32 |
-| 85 | Team onboarding | Meet the team, the collaborators and your supervisor. | Clarify the responsibilities and the priorities. | 31, 32 |
+| 85 | Team onboarding | Meet the team, the collaborators, and your supervisor. | Clarify the responsibilities and the priorities. | 31, 32 |
 | 86 | Team onboarding | Find a buddy or a mentor. Set up regular meetings. | Shadow a colleague during the standard work. | 31, 32 |
 | 87 | Team onboarding | Learn the communication tools of the team. | Chat, email, tickets. Find out which tool is for which question. | 32 |
 | 88 | Team onboarding | Find the internal and the external documentation. |  | 32 |
 | 89 | Team onboarding | Join the regular team meetings. Find the meeting notes. |  | 32 |
 | 90 | Team onboarding | Find a pain point in a workflow where you can help. | Days 31–60. | 31 |
-| 91 | Team onboarding | Own one deliverable. | Days 61–90: a feature, a tool, a workflow or a service. | 31 |
+| 91 | Team onboarding | Own one deliverable. | Days 61–90: a feature, a tool, a workflow, or a service. | 31 |
 | 92 | Team onboarding | Give a knowledge-sharing talk. | Days 61–90. | 31 |
 | 93 | Team onboarding | Plan your learning. Set goals for the next 6–12 months. |  | 31, 32 |
 | 94 | Team onboarding | Give feedback on the onboarding. |  | 31 |

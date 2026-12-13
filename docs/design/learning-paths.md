@@ -1,42 +1,67 @@
 # Learning paths
 
-A learning path is an ordered sequence of learning activities. It moves a learner from a start competence to a goal competence. Prerequisites set the order. A checkpoint shows that the learner reached the goal ([Learning Path Specification](https://www.academia.edu/22122142/Learning_Path_Specification); [Wikipedia: Learning pathway](https://en.wikipedia.org/wiki/Learning_pathway)).
+A learning path is an ordered sequence of learning activities. It moves a
+learner from a start competence to a goal competence. Prerequisites set the
+order. A checkpoint shows that the learner reached the goal ([Learning Path
+Specification](https://www.academia.edu/22122142/Learning_Path_Specification);
+[Wikipedia: Learning pathway](https://en.wikipedia.org/wiki/Learning_pathway)).
 
 The numbers in this file are task numbers:
 
-- `C12` is task 12 in [contributor.md](contributor.md).
-- `M12` is task 12 in [maintainer.md](maintainer.md).
+- `C12` is task 12 in [contributor.md](../content/contributor.md).
+- `M12` is task 12 in [maintainer.md](../content/maintainer.md).
 
 The tables are the only source of the task text.
 
 Each path has the same fields:
 
 - **Goal:** the competence at the end.
-- **Start:** the prerequisites.
+- **Start:** the prerequisites. They apply only in single-player mode. See
+  [Order of the paths](#order-of-the-paths).
 - **Stages:** the tasks, in order. A stage needs the stage before it.
 - **Checkpoint:** the exercise in the sandbox that shows the goal.
-- **Sandbox needs:** the features that the game must have for this path. See [sandbox-requirements.md](sandbox-requirements.md).
+- **Sandbox needs:** the features that the game must have for this path. See
+  [sandbox-requirements.md](../tech/sandbox-requirements.md).
 
 ## Outside the sandbox
 
-The sandbox has no chat, mailing list, forum or private report channel. The paths do not use these tasks: C46, C50, C53, C75, C87, M27, M49. The task tables keep them.
+The sandbox has no chat, mailing list, forum, or private report channel. The
+paths do not use these tasks: C46, C50, C53, C75, C87, M27, M49. The task tables
+keep them.
 
-The sandbox has no security lead role. The paths do not use the security tasks M91–M97. Task M90 stays in the New project path.
+The sandbox has no security lead role. The paths do not use the security tasks
+M91–M97. Task M90 stays in the New project path.
 
-For community building, read these references in [references.md](references.md):
+For community building, read these references in
+[references.md](../content/references.md):
 
-- 7: Fogel, *Producing open source software*, [Chapter 6 "Communications"](https://producingoss.com/en/communications.html). It covers forums, written culture and difficult people.
+- 7: Fogel, *Producing open source software*, [Chapter 6
+  "Communications"](https://producingoss.com/en/communications.html). It covers
+  forums, written culture, and difficult people.
 - 36: Open Source Guides, *Building welcoming communities*.
 - 37: CHAOSS, *Practitioner guides* for community health.
 
-## The ladder
+## Order of the paths
 
-A player starts as a contributor. After the contributor paths, the player can continue as a promoted contributor on the maintainer paths.
+The order depends on the game mode.
+
+In single-player mode, the paths form a ladder. The player starts as a
+contributor. After the contributor paths, the player can continue as a promoted
+contributor on the maintainer paths.
 
 ```mermaid
 flowchart LR
   A["Part A<br/>Contributor paths"] --> B["Promoted contributor<br/>(start situation in part B)"] --> C["Part B<br/>Maintainer paths"]
 ```
+
+In multiplayer mode, the paths have no fixed order. Each player has 1 role in a
+round, for example in [multiplayer-quests.md](multiplayer-quests.md). The
+players can switch roles in the next round. A player can then play a maintainer
+role before a contributor role.
+
+In multiplayer mode, the **Start** fields do not apply. The quest issue of a
+role gives the player the permissions and the steps for that role. For example,
+a new player can take the Reviewer role in round 1.
 
 ## Part A · Contributors
 
@@ -44,7 +69,8 @@ flowchart LR
 
 A player does 3 steps:
 
-1. Choose a project. Do the setup. Then choose 1 start situation: team member or outside contributor.
+1. Choose a project. Do the setup. Then choose 1 start situation: team member or
+   outside contributor.
 2. Do the core path: the first contribution.
 3. Choose 1 or more branches.
 
@@ -86,8 +112,10 @@ flowchart LR
 
 - **Goal:** You choose a project that fits you and know how to reach its people.
 - **Start:** No prerequisites.
-- **Checkpoint:** Name the project and the reason for your choice. Post 1 good first question in an issue.
-- **Sandbox needs:** 2–3 seeded projects with different activity and rules, a mentor actor.
+- **Checkpoint:** Name the project and the reason for your choice. Post 1 good
+  first question in an issue.
+- **Sandbox needs:** 2–3 seeded projects with different activity and rules, a
+  mentor actor.
 
 ```mermaid
 flowchart LR
@@ -98,7 +126,8 @@ flowchart LR
 
 - **Goal:** You have a working GitHub account and can write Markdown.
 - **Start:** No prerequisites.
-- **Checkpoint:** Sign in with 2FA. Test the SSH key. Write a README with a heading and a list.
+- **Checkpoint:** Sign in with 2FA. Test the SSH key. Write a README with a
+  heading and a list.
 - **Sandbox needs:** an account on the forge, SSH access, notification settings.
 
 ```mermaid
@@ -122,8 +151,10 @@ flowchart LR
 
 - **Goal:** You work on a repository that you cannot write to.
 - **Start:** New to GitHub.
-- **Checkpoint:** Fork and clone the repository. Fix a seeded "permission denied" error. Sync the fork after an upstream change.
-- **Sandbox needs:** a repository without write access for the player, an upstream change during the exercise.
+- **Checkpoint:** Fork and clone the repository. Fix a seeded "permission
+  denied" error. Sync the fork after an upstream change.
+- **Sandbox needs:** a repository without write access for the player, an
+  upstream change during the exercise.
 
 ```mermaid
 flowchart LR
@@ -134,8 +165,10 @@ flowchart LR
 
 - **Goal:** You get your first pull request merged.
 - **Start:** 1 start situation.
-- **Checkpoint:** A maintainer actor merges your pull request. This is the existing quest in `scenarios/first-contribution.md`.
-- **Sandbox needs:** seeded issues with "good first issue", a maintainer actor, a reviewer actor, CI.
+- **Checkpoint:** A maintainer actor merges your pull request. This is the
+  existing quest in `scenarios/first-contribution.md`.
+- **Sandbox needs:** seeded issues with "good first issue", a maintainer actor,
+  a reviewer actor, CI.
 
 ```mermaid
 flowchart LR
@@ -148,8 +181,10 @@ flowchart LR
 
 - **Goal:** You write issues that a maintainer can act on.
 - **Start:** First contribution.
-- **Checkpoint:** Write 1 bug report and 1 feature request. The maintainer actor accepts both without a question.
-- **Sandbox needs:** a seeded bug that the player can find, issue templates, a maintainer actor that asks for missing details.
+- **Checkpoint:** Write 1 bug report and 1 feature request. The maintainer actor
+  accepts both without a question.
+- **Sandbox needs:** a seeded bug that the player can find, issue templates, a
+  maintainer actor that asks for missing details.
 
 ```mermaid
 flowchart LR
@@ -161,7 +196,8 @@ flowchart LR
 - **Goal:** You work in parallel with others without breaking their work.
 - **Start:** First contribution.
 - **Checkpoint:** Resolve a seeded merge conflict. Fix a failing CI check.
-- **Sandbox needs:** a collaborator actor that pushes to the same file, pre-commit hooks, CI that can fail.
+- **Sandbox needs:** a collaborator actor that pushes to the same file,
+  pre-commit hooks, CI that can fail.
 
 ```mermaid
 flowchart LR
@@ -172,8 +208,10 @@ flowchart LR
 
 - **Goal:** You keep a pull request moving, also when it is slow or declined.
 - **Start:** First contribution.
-- **Checkpoint:** Follow up on a seeded pull request with no reply. Accept the rejection politely.
-- **Sandbox needs:** a reviewer actor that does not answer for some time, a maintainer actor that declines the pull request.
+- **Checkpoint:** Follow up on a seeded pull request with no reply. Accept the
+  rejection politely.
+- **Sandbox needs:** a reviewer actor that does not answer for some time, a
+  maintainer actor that declines the pull request.
 
 ```mermaid
 flowchart LR
@@ -184,7 +222,8 @@ flowchart LR
 
 - **Goal:** You help other contributors and take part in the community.
 - **Start:** First contribution.
-- **Checkpoint:** Introduce yourself in the welcome issue. Review the pull request of another contributor actor.
+- **Checkpoint:** Introduce yourself in the welcome issue. Review the pull
+  request of another contributor actor.
 - **Sandbox needs:** a welcome issue, a pull request of a contributor actor.
 
 ```mermaid
@@ -194,10 +233,13 @@ flowchart LR
 
 #### Code contributor
 
-- **Goal:** You make a change to the code that the maintainers accept with few review rounds.
+- **Goal:** You make a change to the code that the maintainers accept with few
+  review rounds.
 - **Start:** First contribution.
-- **Checkpoint:** Change the behaviour of a function. Add a test and a release note. Build the docs.
-- **Sandbox needs:** a code change that needs a test, a docs build, a release-note folder.
+- **Checkpoint:** Change the behaviour of a function. Add a test and a release
+  note. Build the docs.
+- **Sandbox needs:** a code change that needs a test, a docs build, a
+  release-note folder.
 
 ```mermaid
 flowchart LR
@@ -206,10 +248,12 @@ flowchart LR
 
 #### Mentored programme
 
-- **Goal:** You apply to and work in a mentored programme such as Outreachy or Google Summer of Code.
+- **Goal:** You apply to and work in a mentored programme such as Outreachy or
+  Google Summer of Code.
 - **Start:** First contribution.
 - **Checkpoint:** Write a project proposal. Write 1 weekly update.
-- **Sandbox needs:** a mentor actor, a proposal template, a weekly-update template.
+- **Sandbox needs:** a mentor actor, a proposal template, a weekly-update
+  template.
 
 ```mermaid
 flowchart LR
@@ -218,7 +262,8 @@ flowchart LR
 
 #### Research team member
 
-- **Goal:** You become a productive member of a research software team in 90 days.
+- **Goal:** You become a productive member of a research software team in 90
+  days.
 - **Start:** Team member.
 - **Checkpoint:** Own 1 deliverable. Give 1 short talk to the team.
 - **Sandbox needs:** a meeting-notes page, a buddy actor, a supervisor actor.
@@ -236,7 +281,8 @@ A player does 3 steps:
 
 1. Choose 1 start situation.
 2. Do the core path.
-3. Choose 1 or more roles. The roles follow the permission levels: triage, write, maintain, admin.
+3. Choose 1 or more roles. The roles follow the permission levels: triage,
+   write, maintain, admin.
 
 The self-care module belongs to each path.
 
@@ -275,8 +321,10 @@ flowchart LR
 #### Promoted contributor
 
 - **Goal:** You move from contributor to maintainer with support from the team.
-- **Start:** You contributed to the project several times. In the game: the first contribution and 1 branch of part A.
-- **Checkpoint:** Post an introduction and your goals in an issue for the maintainers. Agree on a check-in date with your mentor.
+- **Start:** You contributed to the project several times. In the game: the
+  first contribution and 1 branch of part A.
+- **Checkpoint:** Post an introduction and your goals in an issue for the
+  maintainers. Agree on a check-in date with your mentor.
 - **Sandbox needs:** an issue for the maintainers, a mentor actor.
 
 ```mermaid
@@ -288,8 +336,10 @@ flowchart LR
 
 - **Goal:** You take over an existing project and know its state.
 - **Start:** The former maintainer steps down.
-- **Checkpoint:** Write a short state report: open issues, priorities, roadmap. Then decide: continue or archive.
-- **Sandbox needs:** a project with old issues and outdated docs, a former-maintainer actor.
+- **Checkpoint:** Write a short state report: open issues, priorities, roadmap.
+  Then decide: continue or archive.
+- **Sandbox needs:** a project with old issues and outdated docs, a
+  former-maintainer actor.
 
 ```mermaid
 flowchart LR
@@ -301,7 +351,9 @@ flowchart LR
 
 - **Goal:** You set up a project that is ready for contributors.
 - **Start:** No prerequisites.
-- **Checkpoint:** The repository has a README with a vision, `LICENSE`, `CONTRIBUTING.md` with an AI policy, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CITATION.cff`, templates, branch protection and CI.
+- **Checkpoint:** The repository has a README with a vision, `LICENSE`,
+  `CONTRIBUTING.md` with an AI policy, `CODE_OF_CONDUCT.md`, `SECURITY.md`,
+  `CITATION.cff`, templates, branch protection, and CI.
 - **Sandbox needs:** an empty repository, admin permission, CI.
 
 ```mermaid
@@ -311,10 +363,13 @@ flowchart LR
 
 ### B2 · Core path
 
-- **Goal:** You handle a typical issue and pull request from the first reply to the merge or the close.
+- **Goal:** You handle a typical issue and pull request from the first reply to
+  the merge or the close.
 - **Start:** 1 start situation. Write permission.
-- **Checkpoint:** Handle 1 seeded issue and 1 seeded pull request to the end. Decline 1 out-of-scope pull request politely.
-- **Sandbox needs:** an actor that opens an issue and a pull request and answers the review, an out-of-scope pull request, CI.
+- **Checkpoint:** Handle 1 seeded issue and 1 seeded pull request to the end.
+  Decline 1 out-of-scope pull request politely.
+- **Sandbox needs:** an actor that opens an issue and a pull request and answers
+  the review, an out-of-scope pull request, CI.
 
 ```mermaid
 flowchart LR
@@ -329,8 +384,10 @@ flowchart LR
 
 - **Goal:** You turn new issues into clear, actionable items.
 - **Start:** Core path. Triage permission.
-- **Checkpoint:** Triage 5 seeded issues: a duplicate, a bug without steps, a good first issue, spam, a stale issue.
-- **Sandbox needs:** a label set, seeded issues of each type, a reporter actor that answers questions.
+- **Checkpoint:** Triage 5 seeded issues: a duplicate, a bug without steps, a
+  good first issue, spam, a stale issue.
+- **Sandbox needs:** a label set, seeded issues of each type, a reporter actor
+  that answers questions.
 
 ```mermaid
 flowchart LR
@@ -341,8 +398,10 @@ flowchart LR
 
 - **Goal:** You review and merge pull requests so that contributors come back.
 - **Start:** Core path. Write permission.
-- **Checkpoint:** Review 3 seeded pull requests: 1 ready to merge, 1 that needs changes, 1 with a merge conflict.
-- **Sandbox needs:** seeded pull requests, a contributor actor that answers the review, CI.
+- **Checkpoint:** Review 3 seeded pull requests: 1 ready to merge, 1 that needs
+  changes, 1 with a merge conflict.
+- **Sandbox needs:** seeded pull requests, a contributor actor that answers the
+  review, CI.
 
 ```mermaid
 flowchart LR
@@ -353,8 +412,10 @@ flowchart LR
 
 - **Goal:** You publish a new version that users can trust.
 - **Start:** Reviewer. Maintain permission.
-- **Checkpoint:** Release a new version of tinystats with a version number, a changelog entry and a tag.
-- **Sandbox needs:** tags and releases, a changelog file, merged changes since the last release, a substitute for Zenodo.
+- **Checkpoint:** Release a new version of tinystats with a version number, a
+  changelog entry, and a tag.
+- **Sandbox needs:** tags and releases, a changelog file, merged changes since
+  the last release, a substitute for Zenodo.
 
 ```mermaid
 flowchart LR
@@ -365,8 +426,10 @@ flowchart LR
 
 - **Goal:** You keep contributors motivated and the tone kind.
 - **Start:** Core path.
-- **Checkpoint:** Guide a newcomer actor to a merged first pull request. Answer 1 hostile comment.
-- **Sandbox needs:** a newcomer actor, a hostile actor, a "cookie licking" actor.
+- **Checkpoint:** Guide a newcomer actor to a merged first pull request. Answer
+  1 hostile comment.
+- **Sandbox needs:** a newcomer actor, a hostile actor, a "cookie licking"
+  actor.
 
 ```mermaid
 flowchart LR
@@ -377,8 +440,10 @@ flowchart LR
 
 - **Goal:** You make decisions in public and share responsibility.
 - **Start:** Community lead. Admin permission.
-- **Checkpoint:** Write `GOVERNANCE.md` and an AI contribution policy for tinystats. Decide on 1 seeded request for commit access.
-- **Sandbox needs:** a request for commit access, a silent maintainer actor, a fork announcement, a request to change the licence.
+- **Checkpoint:** Write `GOVERNANCE.md` and an AI contribution policy for
+  tinystats. Decide on 1 seeded request for commit access.
+- **Sandbox needs:** a request for commit access, a silent maintainer actor, a
+  fork announcement, a request to change the licence.
 
 ```mermaid
 flowchart LR
@@ -387,10 +452,12 @@ flowchart LR
 
 #### Conduct team
 
-- **Goal:** You handle a conduct report fairly, fast and in confidence.
+- **Goal:** You handle a conduct report fairly, fast, and in confidence.
 - **Start:** Community lead. Admin permission, so that you can block a user.
-- **Checkpoint:** Handle 1 seeded conduct report from the receipt to the outcome. Handle 1 appeal.
-- **Sandbox needs:** a reporter actor, a reported actor, a committee member with a conflict of interest.
+- **Checkpoint:** Handle 1 seeded conduct report from the receipt to the
+  outcome. Handle 1 appeal.
+- **Sandbox needs:** a reporter actor, a reported actor, a committee member with
+  a conflict of interest.
 
 ```mermaid
 flowchart LR
@@ -401,7 +468,8 @@ flowchart LR
 
 - **Goal:** You keep your workload sustainable.
 - **Start:** Each path includes this module.
-- **Checkpoint:** Publish your availability. Name 1 co-maintainer who covers your break.
+- **Checkpoint:** Publish your availability. Name 1 co-maintainer who covers
+  your break.
 - **Sandbox needs:** a profile status or a pinned issue.
 
 ```mermaid
