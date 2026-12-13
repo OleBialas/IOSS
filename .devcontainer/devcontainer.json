@@ -1,0 +1,41 @@
+{
+  "name": "IOSS sandbox",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    // Docker in Docker, not Docker outside of Docker: the bind mounts in
+    // sandbox/compose.yaml need the daemon to see the workspace files.
+    // moby packages do not exist for Debian trixie, the base of the image.
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
+  },
+  // ROOT_URL of Forgejo is the forwarded URL of the port, so the links in
+  // Forgejo open in the browser. The port stays private, so git cannot use
+  // that URL. start.sh and setup.py tell git to use localhost:3000 instead,
+  // in the codespace terminal and in CI jobs.
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Forgejo",
+      "onAutoForward": "notify"
+    }
+  },
+  // The learner starts in an empty folder and clones tinystats there.
+  // The folder must exist in the repository: Codespaces opens it at once.
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/learner",
+  // Lifecycle commands run in workspaceFolder.
+  "postStartCommand": "bash ../.devcontainer/start.sh",
+  "customizations": {
+    // Open the guide of the learner the first time the codespace opens.
+    // Works only in the VS Code web client. Paths start at the repository root.
+    "codespaces": {
+      "openFiles": ["learner/README.md"]
+    },
+    "vscode": {
+      "settings": {
+        // Show only the tinystats clone in Source Control, not IOSS.
+        "git.openRepositoryInParentFolders": "never"
+      }
+    }
+  }
+}

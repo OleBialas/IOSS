@@ -4,6 +4,10 @@ title: "Get started"
 
 The sandbox is a local [Forgejo](https://forgejo.org/) instance on your computer. It has the practice repository, the actors of the community and the CI. Nothing reaches GitHub.
 
+::: {.callout-tip}
+No Docker? [Play in the browser](codespaces.qmd) with GitHub Codespaces.
+:::
+
 ## Requirements
 
 - Docker with `docker compose` (see [Install Docker](#install-docker) if you do not have it)
@@ -105,6 +109,28 @@ The first CI job takes about 5 minutes, because Docker downloads the images. Lat
 ```bash
 grep NEWCOMER_PASSWORD .env
 ```
+
+## Fork and clone tinystats
+
+`newcomer` has read access only, as on GitHub when you are not a member of the
+project. Fork the repository first:
+
+1. In Forgejo, open `tinystats/tinystats`. Select **Fork**.
+2. Clone your fork:
+
+```bash
+git clone http://localhost:3000/newcomer/tinystats.git
+```
+
+3. Add the original repository as `upstream`:
+
+```bash
+cd tinystats
+git remote add upstream http://localhost:3000/tinystats/tinystats.git
+```
+
+Push your branches to your fork (`origin`). When git asks for a user name and a
+password, use `newcomer` and the password from `.env`.
 
 ## Play
 

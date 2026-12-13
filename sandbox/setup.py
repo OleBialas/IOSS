@@ -39,7 +39,10 @@ ADMIN = "ioss-admin"
 ACTORS = {
     "maintainer": "admin",
     "reviewer": "write",
-    "newcomer": "write",
+    # The contributor has write access and clones the repository.
+    "contributor": "write",
+    # The newcomer has read access only and must fork the repository.
+    "newcomer": None,
     "fellow": None,
     "ci-bot": "write",
     # The voice of the game. It opens and edits the quest issue.
@@ -54,7 +57,7 @@ runner:
   capacity: 1
   labels:
     - "ubuntu-latest:docker://node:24-bookworm"
-server:
+{envs}server:
   connections:
     forgejo:
       url: http://forgejo:3000/
@@ -63,6 +66,16 @@ server:
 container:
   # The network of the dind service, which is the network of forgejo.
   network: host
+"""
+# Git in a CI job clones from ROOT_URL. A job shares the network of forgejo,
+# so it always reaches Forgejo at localhost:3000. In a codespace, ROOT_URL is
+# the private forwarded URL, which git cannot use. Git config from environment
+# variables sends ROOT_URL to localhost instead.
+RUNNER_ENVS = """\
+  envs:
+    GIT_CONFIG_COUNT: "1"
+    GIT_CONFIG_KEY_0: url.{url}/.insteadOf
+    GIT_CONFIG_VALUE_0: {root_url}
 """
 LABELS = {
     "bug": ("#d73a4a", "Something does not work"),
@@ -139,7 +152,11 @@ def register_runner():
         "--scope", ORG,
         "--secret", secret,
     )  # fmt: skip
-    config = RUNNER_CONFIG.format(uuid=uuid, secret=secret)
+    root_url = os.environ.get("FORGEJO_ROOT_URL", f"{URL}/")
+    envs = ""
+    if root_url != f"{URL}/":
+        envs = RUNNER_ENVS.format(url=URL, root_url=root_url)
+    config = RUNNER_CONFIG.format(uuid=uuid, secret=secret, envs=envs)
     compose_exec("runner", "sh", "-c", "cat > /data/config.yml", stdin=config)
     print(f"Registered the runner for the organisation {ORG}")
 

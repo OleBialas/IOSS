@@ -26,7 +26,7 @@ python3 setup.py
 
 The script does these steps:
 
-1. Creates the admin `ioss-admin` and the actors `maintainer`, `reviewer`, `newcomer`, `fellow`, `ci-bot` and `quest-bot`.
+1. Creates the admin `ioss-admin` and the actors `maintainer`, `reviewer`, `contributor`, `newcomer`, `fellow`, `ci-bot` and `quest-bot`.
 2. Creates the repository `tinystats/tinystats`.
 3. Applies the [seed patches](../seed/patches/) to a clean tinystats. Pushes the result as one commit.
 4. Creates the labels and the 3 [issues](../seed/issues/). The user `fellow` opens the issues.
@@ -42,11 +42,17 @@ To use a local copy of tinystats, run `python3 setup.py --source /path/to/tinyst
 
 Open <http://localhost:3000/tinystats/tinystats>. Log in as `newcomer` with the password from `.env`.
 
-Clone the repository:
+`newcomer` has read access only. Fork the repository in Forgejo first. Then
+clone the fork and add the original repository as `upstream`:
 
 ```bash
-git clone http://localhost:3000/tinystats/tinystats.git
+git clone http://localhost:3000/newcomer/tinystats.git
+cd tinystats
+git remote add upstream http://localhost:3000/tinystats/tinystats.git
 ```
+
+The quest follows only `newcomer`. The user `contributor` has write access and
+can clone the repository directly, but the game master ticks no tasks for it.
 
 The port binds to `127.0.0.1`. Other machines cannot reach the sandbox.
 
@@ -133,6 +139,32 @@ docker compose logs game-master
 ```
 
 Forgejo also shows each delivery and the response at <http://localhost:3000/org/tinystats/settings/hooks>. Log in as `ioss-admin`.
+
+## Codespaces
+
+Learners can start the sandbox in GitHub Codespaces. The guide for learners is
+[Play in the browser](https://olebialas.github.io/IOSS/codespaces.html). These
+files set up the codespace:
+
+- [devcontainer.json](../.devcontainer/devcontainer.json) uses the
+  docker-in-docker feature with `"moby": false`. The moby packages do not exist
+  for Debian trixie, the base of the image. The bind mounts in
+  [compose.yaml](compose.yaml) need Docker in Docker, not Docker outside of
+  Docker.
+- [start.sh](../.devcontainer/start.sh) runs at each start of the codespace. It
+  starts the stack, runs `setup.py`, and writes the logins to
+  `learner/LOGIN.md`.
+- [learner/README.md](../learner/README.md) is the guide that the codespace
+  opens. The codespace opens the folder `learner`, so the learner clones
+  tinystats there.
+
+`FORGEJO_ROOT_URL` is the forwarded URL of port 3000, so the links in Forgejo
+open in the browser. The port is private, so git cannot use this URL. A
+`url.insteadOf` rule sends git to `localhost:3000` instead:
+
+- `start.sh` adds the rule to the git config of the codespace terminal.
+- `setup.py` gives the rule to the runner as `GIT_CONFIG_*` environment
+  variables, so CI jobs can clone.
 
 ## Reset
 

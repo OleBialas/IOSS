@@ -13,3 +13,7 @@ cloud/terraform/.terraform/
 cloud/terraform/*.tfstate*
 cloud/terraform/terraform.tfvars
 cloud/terraform/build/
+
+# Working folder of the learner in a codespace
+learner/*
+!learner/README.md
