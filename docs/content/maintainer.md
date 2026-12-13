@@ -14,7 +14,7 @@
 | 15 | Triage | Label issues so that their type and status are clear. | Use the label guide of the project. "help wanted" attracts contributors. | 1, 2, 6, 9 |
 | 16 | Triage | Link an issue and a pull request with `#<number>`. | GitHub then shows the link on both pages. | 1, 2, 6 |
 | 17 | Communication | Tag a person or a team with `@` when you need their input. | Most people get an email only when someone tags them. | 1 |
-| 18 | Triage | Close a stale, outdated or out-of-scope issue. Explain why. | Never close without a reason. Spam is the only exception. | 1, 6, 11 |
+| 18 | Triage | Close a stale, outdated, or out-of-scope issue. Explain why. | Never close without a reason. Spam is the only exception. | 1, 6, 11 |
 | 19 | Community | Answer a comment about accessibility or exclusionary language. | | 1 |
 | 20 | Triage | Handle spam and bots. | Close it. Do not comment on a bot, because a comment can train it. Add the label "invalid". Report it to GitHub and to the project team. | 1, 9 |
 | 21 | Review and merge | Request a review for a non-trivial change. | | 1, 6 |
@@ -23,7 +23,7 @@
 | 24 | Governance | Decide who must approve a change: you alone, a second maintainer, or an advisory group. | The Carpentries use a rubric for the Curriculum Advisory Committee (CAC). | 1 |
 | 25 | Triage | Sort issues into 3 strategies: escalate; simple fix without review; pull request with review. | The exercise uses real issues of the R-ecology-lesson, for example issue 791. | 1 |
 | 26 | Governance | Tag the advisory group on an issue that needs its decision. | | 1 |
-| 27 | Onboarding | Join the maintainer channels: mailing list, chat and repository notifications. | | 1, 10 |
+| 27 | Onboarding | Join the maintainer channels: mailing list, chat, and repository notifications. | | 1, 10 |
 | 28 | Onboarding | Introduce yourself to the other maintainers. | | 1 |
 | 29 | Community | Attend the regular maintainer meeting. | The Carpentries: monthly, on the third Tuesday, 2 time slots. | 1, 10 |
 | 30 | Community | Set up regular co-working with your co-maintainers. | At least monthly. | 1, 2 |
@@ -31,7 +31,7 @@
 | 32 | Self-care | Tell the others when you take a break or step down. | Short break: tell your co-maintainers. Long break or step down: tell the project team. | 1, 4, 5 |
 | 33 | Communication | Contact the project team when no other maintainer answers. | | 1 |
 | 38 | Triage | Search for duplicates. Close a duplicate and link the original. | GitHub has "Close as duplicate". | 6, 7, 9 |
-| 39 | Triage | Try to reproduce a reported bug. | Ask for the version, the OS, the full error text and the commands. | 7, 9 |
+| 39 | Triage | Try to reproduce a reported bug. | Ask for the version, the OS, the full error text, and the commands. | 7, 9 |
 | 40 | Triage | Check that an issue has a "definition of done". | If not, ask the author, or move the issue to a discussion. | 6 |
 | 41 | Triage | Edit an issue title so that it is short and specific. | | 9 |
 | 42 | Triage | Write a short comment with the next action. Summarise a long thread. | | 9 |
@@ -84,7 +84,7 @@
 | 89 | Release | Archive a project that has no maintainer. | Add a status badge to the README. Close the open issues with a link to the reason. | 3 |
 | 90 | Security | Write a security policy. Link it from the README. | `SECURITY.md`. Enable private vulnerability reporting. | 8, 10 |
 | 91 | Security | Acknowledge a vulnerability report within 1–2 days. | | 8 |
-| 92 | Security | Decide if a report is a vulnerability, a bug or a feature request. | Give the reasons in the reply. | 8 |
+| 92 | Security | Decide if a report is a vulnerability, a bug, or a feature request. | Give the reasons in the reply. | 8 |
 | 93 | Security | Open a security advisory. Add the reporter as a collaborator. | | 8 |
 | 94 | Security | Agree an embargo period with the reporter. | Examples: less than 7 days (distros list), 90 days (Google). | 8 |
 | 95 | Security | Fix a vulnerability on a private branch. | | 8 |
@@ -112,7 +112,7 @@
 | 117 | Communication | Point users with different needs to a fork or a plugin. | | 5 |
 | 118 | Onboarding | Set goals with a new maintainer. Check in every one or two weeks. | | 11 |
 | 119 | Onboarding | Pair with an experienced maintainer on a release. | | 10, 11 |
-| 120 | Onboarding | Read the governance, maintainers and contributing files in your first week. | | 10 |
+| 120 | Onboarding | Read the governance, maintainers, and contributing files in your first week. | | 10 |
 | 121 | Self-care | Publish your availability and your limits. | Example: a pinned issue, the README, your GitHub status. | 4, 5 |
 | 122 | Self-care | Check your workload with a burnout checklist. | | 5 |
 | 123 | Self-care | Recruit co-maintainers so that you can take a break. | | 4, 5 |
@@ -128,9 +128,9 @@
 | 133 | Policies | Get the agreement of all copyright holders before you change the licence. | The commit history shows the contributors. | 5 |
 | 134 | Policies | Ask the maintainers of a dependency without a licence to add one. | Open an issue. If they do not add a licence, do not use the code. | 13 |
 | 135 | Policies | Scan the code and the dependencies for licence conflicts. | Generate an SBOM in CI. | 12 |
-| 136 | Policies | Decide if the project allows, restricts or bans AI-assisted contributions. | Most policies allow AI with disclosure. Some projects ban it. | 14, 17 |
+| 136 | Policies | Decide if the project allows, restricts, or bans AI-assisted contributions. | Most policies allow AI with disclosure. Some projects ban it. | 14, 17 |
 | 137 | Policies | Write an AI contribution policy. Link it from `CONTRIBUTING.md`. | The policy list has examples from about 100 projects. | 14, 15, 16 |
-| 138 | Policies | Define which AI use contributors must disclose. | Drupal: whole functions, classes or long docs. Autocomplete of one line needs no disclosure. | 16 |
+| 138 | Policies | Define which AI use contributors must disclose. | Drupal: whole functions, classes, or long docs. Autocomplete of one line needs no disclosure. | 16 |
 | 139 | Policies | Require an `Assisted-by:` trailer in commits with AI help. | Some projects forbid AI tools in `Co-authored-by:`. | 14, 15 |
 | 140 | Policies | Add an AI disclosure section to the pull request template. |  | 14, 16 |
 | 141 | Policies | Require contributors to explain their change in their own words. | Drupal: "the AI wrote it" is a reason to close the contribution. | 15, 16 |

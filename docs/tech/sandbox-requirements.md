@@ -1,10 +1,14 @@
 # Sandbox requirements
 
-This file lists the features that the learning sandbox must have. The source is the **Sandbox needs** field of each path in [learning-paths.md](learning-paths.md).
+This file lists the features that the learning sandbox must have. The source is
+the **Sandbox needs** field of each path in
+[learning-paths.md](../design/learning-paths.md).
 
-Each requirement has an ID and the paths that need it. Use the ID when you plan or track the work.
+Each requirement has an ID and the paths that need it. Use the ID when you plan
+or track the work.
 
-The sandbox has no chat, mailing list, forum or private report channel. See "Outside the sandbox" in [learning-paths.md](learning-paths.md).
+The sandbox has no chat, mailing list, forum, or private report channel. See
+"Outside the sandbox" in [learning-paths.md](../design/learning-paths.md).
 
 ## 1 · Forge and accounts
 
@@ -55,7 +59,7 @@ The sandbox has no chat, mailing list, forum or private report channel. See "Out
 | I12 | A welcome issue for newcomers. | Community member |
 | I13 | An issue for the maintainers. | Promoted contributor |
 
-## 4 · Git, CI and releases
+## 4 · Git, CI, and releases
 
 | ID | Requirement | Paths |
 | :-- | :-- | :-- |
@@ -69,7 +73,8 @@ The sandbox has no chat, mailing list, forum or private report channel. See "Out
 
 ## 5 · Actors
 
-An actor is a character that the sandbox controls. Each actor must do the behaviour in the table.
+An actor is a character that the sandbox controls. Each actor must do the
+behaviour in the table.
 
 | ID | Actor | Behaviour | Paths |
 | :-- | :-- | :-- | :-- |
@@ -97,11 +102,12 @@ An actor is a character that the sandbox controls. Each actor must do the behavi
 
 ## 6 · Requirements for all paths
 
-The paths do not state these requirements directly. They follow from the requirements above.
+The paths do not state these requirements directly. They follow from the
+requirements above.
 
 | ID | Requirement | Reason |
 | :-- | :-- | :-- |
-| X1 | The sandbox can schedule events in game time. | G4, A3 and I2 need a delay or a change during the exercise. |
+| X1 | The sandbox can schedule events in game time. | G4, A3, and I2 need a delay or a change during the exercise. |
 | X2 | The sandbox can check each checkpoint. | Each path ends with a checkpoint. |
 | X3 | The sandbox can reset a path to its start state. | Seeded content changes during the exercise. |
 | X4 | The sandbox can give the player a start state from an earlier path. | Many paths start after another path. |
